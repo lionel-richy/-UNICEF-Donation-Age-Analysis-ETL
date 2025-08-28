@@ -1,4 +1,4 @@
-# UNICEF Donation Age Analysis ETL Application
+# UNICEF Analysis ETL Application
 
 ## Overview
 
@@ -164,5 +164,3 @@ This project is developed for UNICEF data analysis purposes.
 ## Contact
 
 For technical support or questions about the Delta Sharing profile:
-- Markus Franke: markus.franke@unicef.de
-- Markus Backes: markus.backes@unicef.de
